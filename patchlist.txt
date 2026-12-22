@@ -2297,3 +2297,10 @@
 @FPS
 0:0x2AA804 t1_mov(4, vblank - 1) . 002C 04DD r
 0:0x2AA80E 013C 002C FADC r . (nop *3)
+
+# Final Fantasy X HD Remaster [US 1.00]
+[PCSE00293, ffx_phyreApp.self, 0x70F290D1]
+@IB
+0:0xCAF48 t1_mov(1, 0)
+@FPS
+0:0x97004 t1_mov(0, vblank)
